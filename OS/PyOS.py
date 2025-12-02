@@ -31,6 +31,7 @@ def set_color(color):
 
 
 #test branch
+#snad to pujde
 
 
 okno = tk.Tk()
